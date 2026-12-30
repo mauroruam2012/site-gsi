@@ -1,0 +1,10 @@
+SITE GSI - Primeira versão para publicação
+
+1. Abra index.html localmente para conferir a página.
+2. Crie contato@gsi-automation.com como caixa compartilhada no Microsoft 365 e conceda acesso/Enviar como à conta desejada. O endereço consta no site, mas ainda precisa existir para receber mensagens.
+3. No Azure, crie Static Web App no plano Free, vinculando um repositório GitHub com estes arquivos na raiz. App location: /; API location: vazio; output location: vazio (HTML estático).
+4. Aguarde o endereço padrão *.azurestaticapps.net ficar ativo e valide os links.
+5. Em Custom domains, adicione www.gsi-automation.com e configure o registro DNS solicitado pelo portal. Não altere MX, SPF, DKIM ou DMARC do Microsoft 365.
+6. Teste HTTPS, celular, links de telefone, WhatsApp e e-mail.
+
+Nota: dados cadastrais extraídos do cartão CNPJ fornecido (emitido em 2024); telefone informado pelo proprietário. Confirme se o endereço continua válido antes da publicação.
