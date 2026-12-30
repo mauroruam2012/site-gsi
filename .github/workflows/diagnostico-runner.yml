@@ -1,0 +1,11 @@
+name: Diagnostico Runner
+
+on:
+  workflow_dispatch:
+
+jobs:
+  teste:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Verificar executor
+        run: echo "Runner funcionando"
